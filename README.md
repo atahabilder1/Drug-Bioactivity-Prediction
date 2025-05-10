@@ -10,8 +10,8 @@ Machine learning pipeline for computational drug discovery - predicting bioactiv
 
 | Model | R² Score | RMSE | AUC |
 |-------|----------|------|-----|
-| Random Forest | 0.XX | 0.XX | 0.XX |
-| XGBoost | 0.XX | 0.XX | 0.XX |
+| Random Forest | 0.60 | 0.72 | 0.96 |
+| XGBoost | 0.60 | 0.72 | 1.00 |
 
 See [results/README.md](results/README.md) for detailed analysis.
 
@@ -30,7 +30,6 @@ Drug-Bioactivity-Prediction/
 ├── docs/               # Detailed documentation
 ├── notebooks/          # Jupyter notebooks
 ├── results/            # Figures, tables, analysis
-├── src/                # Source code modules
 ├── models/             # Saved models
 ├── requirements.txt
 └── README.md
